@@ -90,7 +90,7 @@ class SnakeGameClass:
             
         return imgMain
 
-game=SnakeGameClass("Donut.png")
+game=SnakeGameClass("snakegame/Donut.png")
    
 while True:
     success, img = cap.read()
