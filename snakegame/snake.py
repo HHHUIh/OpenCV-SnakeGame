@@ -8,7 +8,7 @@ cap = cv2.VideoCapture(0)
 cap.set(3, 1280)
 cap.set(4, 720)
 
-detector = HandDetector(detectionCon=0.8, maxHands=1)
+detector = HandDetector(detectionCon=0.8, maxHands=1, modelPath="hand_landmarker.task")
 
 class SnakeGameClass:
     def __init__(self,pathFood):
